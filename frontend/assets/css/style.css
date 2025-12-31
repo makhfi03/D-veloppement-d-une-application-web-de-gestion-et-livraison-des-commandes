@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+    --brand: #6366f1;
+    --brand-dark: #4f46e5;
+    --accent: #f43f5e;
+    --bg: #f8fafc;
+    --card-bg: #ffffff;
+    --text-main: #1e293b;
+    --text-muted: #64748b;
+    --radius: 12px;
+    --shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.08);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--bg);
+    color: var(--text-main);
+}
+
+/* Layout */
+.container { max-width: 1200px; margin: 0 auto; padding: 2rem; }
+.flex-between { display: flex; justify-content: space-between; align-items: center; }
+
+/* Navbar */
+nav { background: white; padding: 1rem 5%; border-bottom: 1px solid #e2e8f0; display: flex; justify-content: space-between; align-items: center; sticky: top; }
+.logo { font-weight: 800; font-size: 1.5rem; color: var(--brand); text-decoration: none; }
+
+/* Buttons */
+.btn { padding: 0.75rem 1.5rem; border-radius: var(--radius); border: none; font-weight: 600; cursor: pointer; transition: 0.3s; text-decoration: none; display: inline-block; }
+.btn-primary { background: var(--brand); color: white; }
+.btn-primary:hover { background: var(--brand-dark); transform: translateY(-2px); }
+
+/* Cards & Badges */
+.card { background: var(--card-bg); border-radius: var(--radius); padding: 1.5rem; box-shadow: var(--shadow); margin-bottom: 1rem; border: 1px solid #f1f5f9; }
+.badge { padding: 0.4rem 0.8rem; border-radius: 20px; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; }
+.status-created { background: #e0f2fe; color: #0369a1; }
+.status-progress { background: #fef3c7; color: #92400e; }
+.status-done { background: #dcfce7; color: #166534; }
+
+/* Forms */
+input, select { width: 100%; padding: 0.8rem; margin: 0.5rem 0 1.2rem; border: 1px solid #e2e8f0; border-radius: 8px; outline: none; }
+input:focus { border-color: var(--brand); ring: 2px solid var(--brand); }

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>QuickDelivery | Solution Logistique</title>
+    <link rel="stylesheet" href="/frontend/assets/css/style.css">
+</head>
+
+<body>
+    <nav>
+        <a href="index.html" class="logo">QuickDelivery.</a>
+        <div class="nav-links">
+            <a href="#features"
+                style="margin-right: 20px; text-decoration: none; color: var(--text-muted);">Missions</a>
+            <a href="auth/login.html" class="btn btn-primary">Connexion</a>
+        </div>
+    </nav>
+
+    <header class="container" style="text-align: center; padding: 100px 0;">
+        <h1 style="font-size: 3.5rem; margin-bottom: 1.5rem;">Expédiez vos colis en <span
+                style="color: var(--brand);">un clin d'œil</span>.</h1>
+        <p style="font-size: 1.2rem; color: var(--text-muted); margin-bottom: 2rem;">La plateforme qui connecte clients
+            pressés et livreurs certifiés.</p>
+        <div style="gap: 15px; display: flex; justify-content: center;">
+            <a href="/frontend/auth/register.html" class="btn btn-primary">Commencer maintenant</a>
+            <a href="#features" class="btn" style="background: #fff; border: 1px solid #ddd;">En savoir plus</a>
+        </div>
+    </header>
+
+    <div id="notification-center" class="card"
+        style="position: absolute; top: 70px; right: 5%; width: 300px; z-index: 1001; display: none;">
+        <h4 style="margin-bottom: 10px;">Notifications</h4>
+        <div style="font-size: 0.85rem; padding: 10px; border-bottom: 1px solid #eee;">
+            <p>🚚 <strong>Offre reçue !</strong> Un livreur a proposé 35€ pour votre colis.</p>
+            <span style="color: var(--text-muted); font-size: 0.7rem;">Il y a 5 min</span>
+        </div>
+        <div style="font-size: 0.85rem; padding: 10px;">
+            <p>✅ <strong>Livraison validée.</strong> Votre commande #8829 est terminée.</p>
+            <span style="color: var(--text-muted); font-size: 0.7rem;">Il y a 1 heure</span>
+        </div>
+
+    </div>
+</body>
+
+</html>
