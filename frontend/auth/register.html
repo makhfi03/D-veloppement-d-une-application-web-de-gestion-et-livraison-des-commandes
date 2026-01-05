@@ -7,21 +7,21 @@
 <body style="display: grid; place-items: center; min-height: 100vh;">
     <div class="card" style="width: 400px;">
         <h2 style="margin-bottom: 1rem; text-align: center;">Créer un compte</h2>
-        <form>
+        <form action="/backend/Auth/SignUp.php" method="post">
             <label>Nom Complet</label>
-            <input type="text" placeholder="John Doe">
+            <input type="text" name="username" placeholder="John Doe">
             
             <label>Je suis un :</label>
-            <select>
+            <select name="role_id">
                 <option value="client">Client (Je commande)</option>
                 <option value="livreur">Livreur (Je livre)</option>
             </select>
 
             <label>Email</label>
-            <input type="email" placeholder="john@example.com">
+            <input type="email" name="email" placeholder="john@example.com">
             
             <label>Mot de passe</label>
-            <input type="password" placeholder="••••••••">
+            <input type="password" name="password" placeholder="••••••••">
 
             <button type="submit" class="btn btn-primary" style="width: 100%;">S'inscrire</button>
         </form>

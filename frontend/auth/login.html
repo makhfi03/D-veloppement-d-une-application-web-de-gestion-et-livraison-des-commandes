@@ -11,15 +11,18 @@
             <h2 style="font-size: 1.5rem;">Bon retour !</h2>
             <p style="color: var(--text-muted);">Connectez-vous pour gérer vos envois.</p>
         </div>
-        <form>
+        <form action="../../backend/Auth/Login.php" method="post">
+            <label>Username</label>
+            <input type="text" name="username" placeholder="Username123" required>
+
             <label>Email professionnel</label>
-            <input type="email" placeholder="nom@entreprise.fr" required>
+            <input type="email" name="email" placeholder="nom@entreprise.fr" required>
             
             <div style="display: flex; justify-content: space-between; align-items: center;">
                 <label>Mot de passe</label>
                 <a href="#" style="font-size: 0.8rem; color: var(--brand); text-decoration: none;">Oublié ?</a>
             </div>
-            <input type="password" placeholder="••••••••" required>
+            <input type="password" name="password" placeholder="••••••••" required>
 
             <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Se connecter</button>
         </form>
