@@ -1,18 +1,20 @@
-<?php 
+<?php
 
-class Commandes{
+class Commande
+{
     private int $id;
     private string $description;
     private string $etat;
-    private DateTime $date;
+    private DateTime $date_creation;
 
-    public function __construct($id, $description, $etat, $date){
+    public function __construct($id, $description, $etat, $date_creation)
+    {
         $this->id = $id;
         $this->description = $description;
         $this->etat = $etat;
-        $this->date = $date;
+        $this->date_creation = $date_creation;
     }
-    
+
 
     public function getId(): int
     {
@@ -52,12 +54,12 @@ class Commandes{
 
     public function getDate(): DateTime
     {
-        return $this->date;
+        return $this->date_creation;
     }
 
-    public function setDate(DateTime $date): self
+    public function setDate(DateTime $date_creation): self
     {
-        $this->date = $date;
+        $this->date_creation = $date_creation;
 
         return $this;
     }

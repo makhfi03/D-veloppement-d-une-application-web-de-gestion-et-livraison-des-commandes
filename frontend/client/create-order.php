@@ -1,14 +1,16 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <link rel="stylesheet" href="/frontend/assets/css/style.css">
 </head>
+
 <body>
-    
+
     <nav>
         <a href="/frontend/index.html" class="logo">QuickDelivery.</a>
-        <a href="orders.html" style="text-decoration: none; color: var(--text-main);">← Retour</a>
+        <a href="orders.php" style="text-decoration: none; color: var(--text-main);">← Retour</a>
     </nav>
 
     <div class="container" style="max-width: 800px;">
@@ -46,4 +48,5 @@
         </div>
     </div>
 </body>
+
 </html>

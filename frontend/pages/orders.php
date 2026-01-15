@@ -1,13 +1,28 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <link rel="stylesheet" href="/frontend/assets/css/style.css">
 </head>
+
 <body>
+
+    <?php include '../../backend/Auth/Login.php' ?>;
+
+    <header>
+        <nav>
+            <a href="../../index.html" class="logo">QuickDelivery.</a>
+            <div style="display: flex; align-items: center; gap: 20px;">
+                <span class="badge" id="userRoleBadge" style="background: #f1f5f9;"><?= $user['role'] ?></span>
+                <a href="../auth/logout.php" class="btn-logout">Déconnexion</a>
+            </div>
+        </nav>
+    </header>
+
     <div class="container" style="max-width: 900px;">
         <div class="flex-between" style="margin-bottom: 20px;">
-            <a href="/frontend/client/orders.html" class="btn" style="background: #e2e8f0;">← Retour à la liste</a>
+            <a href="/frontend/client/orders.php" class="btn" style="background: #e2e8f0;">← Retour à la liste</a>
             <span class="badge status-progress">En cours de livraison</span>
         </div>
 
@@ -18,7 +33,7 @@
                     <p><strong>📍 Départ:</strong> 45 Avenue de la République, Paris</p>
                     <p style="margin-top: 10px;"><strong>🏁 Arrivée:</strong> 12 Rue du Port, Bordeaux</p>
                 </div>
-                
+
                 <h4>Description du contenu</h4>
                 <p style="color: var(--text-muted); margin-bottom: 20px;">
                     3 Cartons de matériel informatique fragile. Poids total estimé : 15kg.
@@ -34,7 +49,7 @@
             <div class="card" style="height: fit-content;">
                 <h3>Actions</h3>
                 <hr style="margin: 15px 0; border: 0; border-top: 1px solid #eee;">
-                
+
                 <button class="btn btn-primary" style="width: 100%; margin-bottom: 10px;" onclick="updateOrderStatus('expediee')">
                     Marquer comme Expédié
                 </button>
@@ -46,4 +61,5 @@
         </div>
     </div>
 </body>
+
 </html>

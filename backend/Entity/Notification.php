@@ -1,13 +1,14 @@
-<?php 
+<?php
 
-class Notifications 
+class Notifications
 {
     private int $id;
     private string $contenu;
     private  DateTime $date_notification;
     private Utilisateur $utilisateur;
 
-    public function __construct($id, $contenu, $date_notification, $utilisateur){
+    public function __construct($id, $contenu, $date_notification, $utilisateur)
+    {
         $this->id = $id;
         $this->contenu = $contenu;
         $this->date_notification = $date_notification;

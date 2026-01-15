@@ -1,31 +1,27 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <link rel="stylesheet" href="/frontend/assets/css/style.css">
 </head>
+
 <body>
+
     <header>
         <nav>
-    <a href="../../index.html" class="logo">QuickDelivery.</a>
-    <div style="display: flex; align-items: center; gap: 20px;">
-        <span class="badge" id="userRoleBadge" style="background: #f1f5f9;">Client</span>
-        
-        <button type="button" class="btn-logout">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
-                <polyline points="16 17 21 12 16 7"></polyline>
-                <line x1="21" y1="12" x2="9" y2="12"></line>
-            </svg>
-            Déconnexion
-        </button>
-    </div>
-</nav>
+            <a href="../../index.html" class="logo">QuickDelivery.</a>
+            <div style="display: flex; align-items: center; gap: 20px;">
+                <span class="badge" id="userRoleBadge" style="background: #f1f5f9;">Client</span>
+                <a href="../auth/logout.php" class="btn-logout">Déconnexion</a>
+            </div>
+        </nav>
     </header>
+
     <div class="container">
         <div class="flex-between" style="margin-bottom: 2rem;">
             <h2>Mes Commandes</h2>
-            <a href="create-order.html" class="btn btn-primary">+ Nouvelle Commande</a>
+            <a href="create-order.php" class="btn btn-primary">+ Nouvelle Commande</a>
         </div>
 
         <div class="card">
@@ -43,4 +39,5 @@
         </div>
     </div>
 </body>
+
 </html>

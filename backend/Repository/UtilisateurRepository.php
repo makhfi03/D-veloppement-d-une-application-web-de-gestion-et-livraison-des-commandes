@@ -1,7 +1,10 @@
 <?php 
     class UtilisateurRepository{
-    public function signup(Utilisateur $user, $conn){
-    $stmt = $conn->prepare('INSERT INTO utilisateurs (id, nom, prenom, email, password, role) VALUES (?, ?, ?, ?, ?, ?)');
-    return $stmt->execute([null, $user->getNom(), $user->getEmail(), $user->getPassword(), $user->getRole()]);
+    public function signup($pdo){
+    if (!empty($username) && !empty($password)) {
+        $stmt = $pdo->prepare("SELECT * FROM utilisateur WHERE username = ?");
+        $stmt->execute([$username]);
+        $user = $stmt->fetch(PDO::FETCH_ASSOC);
     }
-    }
+}
+}

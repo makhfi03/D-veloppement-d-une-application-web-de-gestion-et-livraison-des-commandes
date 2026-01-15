@@ -1,16 +1,18 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <link rel="stylesheet" href="/frontend/assets/css/style.css">
 </head>
+
 <body style="display: grid; place-items: center; min-height: 100vh;">
     <div class="card" style="width: 400px;">
         <h2 style="margin-bottom: 1rem; text-align: center;">Créer un compte</h2>
         <form action="/backend/Auth/SignUp.php" method="post">
             <label>Nom Complet</label>
             <input type="text" name="username" placeholder="John Doe">
-            
+
             <label>Je suis un :</label>
             <select name="role">
                 <option value="client">Client (Je commande)</option>
@@ -19,7 +21,7 @@
 
             <label>Email</label>
             <input type="email" name="email" placeholder="john@example.com">
-            
+
             <label>Mot de passe</label>
             <input type="password" name="password" placeholder="••••••••">
 
@@ -27,4 +29,5 @@
         </form>
     </div>
 </body>
+
 </html>

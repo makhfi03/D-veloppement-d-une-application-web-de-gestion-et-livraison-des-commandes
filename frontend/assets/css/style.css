@@ -43,3 +43,31 @@ nav { background: white; padding: 1rem 5%; border-bottom: 1px solid #e2e8f0; dis
 /* Forms */
 input, select { width: 100%; padding: 0.8rem; margin: 0.5rem 0 1.2rem; border: 1px solid #e2e8f0; border-radius: 8px; outline: none; }
 input:focus { border-color: var(--brand); ring: 2px solid var(--brand); }
+
+.btn-logout {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: transparent;
+    color: var(--danger);
+    border: 1px solid #fee2e2;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-logout:hover {
+    background: #fef2f2;
+    border-color: var(--danger);
+    transform: translateY(-1px);
+}
+
+.btn-logout svg {
+    transition: transform 0.2s ease;
+}
+
+.btn-logout:hover svg {
+    transform: translateX(3px);
+}
